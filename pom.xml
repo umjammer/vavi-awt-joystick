@@ -57,7 +57,7 @@
       <dependency>
         <groupId>org.junit</groupId>
         <artifactId>junit-bom</artifactId>
-        <version>6.1.1</version>
+        <version>6.1.3</version>
         <type>pom</type>
         <scope>import</scope>
       </dependency>
@@ -75,7 +75,7 @@
     <dependency>
       <groupId>com.github.umjammer</groupId>
       <artifactId>vavi-commons</artifactId>
-      <version>1.1.23</version>
+      <version>1.1.24</version>
     </dependency>
 
     <dependency>
@@ -92,7 +92,7 @@
 <dependency>
   <groupId>org.apache.commons</groupId>
   <artifactId>commons-lang3</artifactId>
-  <version>3.18.0</version>
+  <version>3.21.0</version>
 </dependency>
     <dependency> <!-- usb4java not contains native library for darwin-aarch64 -->
       <groupId>io.github.dsheirer</groupId>
@@ -115,7 +115,7 @@
     <dependency>
       <groupId>com.github.umjammer</groupId> <!-- org.hid4java / com.github.umjammer -->
       <artifactId>hid4java</artifactId>
-      <version>0.14.12v</version>
+      <version>0.14.14v</version>
     </dependency>
 
     <dependency>
@@ -152,7 +152,7 @@
     <dependency>
       <groupId>com.formdev</groupId>
       <artifactId>flatlaf</artifactId>
-      <version>3.5</version>
+      <version>3.7.2</version>
       <scope>runtime</scope>
     </dependency>
 
@@ -175,7 +175,7 @@
     <dependency>
       <groupId>com.github.umjammer</groupId> <!-- com.github.umjammer -->
       <artifactId>vavi-awt</artifactId>
-      <version>1.0.11</version>
+      <version>1.0.12</version>
       <scope>test</scope>
     </dependency>
   </dependencies>

@@ -91,3 +91,4 @@
 * ~~dualshock4 pad x, y 12bit little endian ???~~
 * rename to vavi-awt-gamepad
 * ~~hide os dependent implementation by interface~~
+* check listener threadsafe, see hid4java
