@@ -9,6 +9,21 @@
 
 🌏 Control the world!
 
+### jinput spi
+
+| type | status | library  | comment|
+|---|:--:|---|--|
+| rococoa | ✅️ | cocoa | dualshok4|
+| usb4java | ✅️ | usb4java, xinput | hori octa |
+
+### joysticklet
+
+| type | status |   | comment|
+|---|:--:|---|--|
+| 1118_505 | ️ |  | unknown 6 buttons |
+| duslshok2 | ️ |  |  |
+
+
 ## Install
 
 * https://jitpack.io/#umjammer/vavi-awt-joystick
@@ -91,3 +106,6 @@
 * ~~dualshock4 pad x, y 12bit little endian ???~~
 * rename to vavi-awt-gamepad
 * ~~hide os dependent implementation by interface~~
+* check listener threadsafe, see hid4java
+* can usb4java wrap java usb spi?
+* make hori octa key assigner plugin?
