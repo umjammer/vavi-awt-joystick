@@ -48,9 +48,9 @@ public class TestCase {
     }
 
     @Property(name = "mid")
-    String mid;
+    String mid; // accepts hex
     @Property(name = "pid")
-    String pid;
+    String pid; // accepts hex
 
     int vendorId;
     int productId;
